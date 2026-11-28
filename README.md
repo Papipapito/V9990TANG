@@ -10,6 +10,23 @@
 > tnCartWonder wt200b shell: multiplexed slot bus, VRAM in the Tang's SDRAM and
 > HDMI (DVI) output at 720x480 or 720x576.
 
+> **Proyecto aparcado (28 de noviembre de 2026).** Para un cartucho de solo
+> V9990 en la WonderTANG, usa
+> **[MSX-V9990-WonderTANG](https://github.com/Angel-Rodriguez-Prada/MSX-V9990-WonderTang)**
+> de Angel Rodríguez Prada. Parte de esta V9990TANG 0.3beta y añade B5/B6 a
+> 640x480, el texto del MSX por el HDMI, la variante Pro Escritorio y unos 25
+> arreglos al tiny9990; está probado en placa. Entre esos arreglos está uno de
+> la paleta que esta versión no tiene: tras un reset, la entrada 0 se
+> corrompía y el fondo salía azul. V9990TANG queda tal cual, con las variantes
+> MegaRAM, `sync` y Nextor, que nunca se probaron en placa.
+>
+> **Project on hold (28 November 2026).** For a V9990-only WonderTANG
+> cartridge use
+> **[MSX-V9990-WonderTANG](https://github.com/Angel-Rodriguez-Prada/MSX-V9990-WonderTang)**
+> by Angel Rodríguez Prada, built on this V9990TANG 0.3beta with B5/B6, MSX text
+> over HDMI and about 25 tiny9990 fixes, tested on hardware (including a palette
+> fix this version lacks).
+
 ## Estado
 
 **Versión 0.3beta (13 de noviembre de 2026), para probar en placa.** Los seis
